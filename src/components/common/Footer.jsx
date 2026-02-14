@@ -11,7 +11,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start gap-8 pb-12 border-b border-[#dacecd]/20">
           <div className="max-w-xl">
             <img
-              src="/logo.png"
+              src="/logo-white.png"
               alt="Connect Surf and Smile"
               className="h-12 w-auto mb-4"
             />
@@ -138,7 +138,7 @@ function Footer() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="http://cssfiber.ng/about-us"
+                  href="/about-us"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#dacecd]/70 hover:text-[#f55b09] text-sm transition-colors"
@@ -148,7 +148,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="http://cssfiber.ng/about-us"
+                  href="/about-us"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#dacecd]/70 hover:text-[#f55b09] text-sm transition-colors"
@@ -158,8 +158,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="http://cssfiber.ng/privacy-policy"
-                  target="_blank"
+                  href="/privacy-policy"
                   rel="noopener noreferrer"
                   className="text-[#dacecd]/70 hover:text-[#f55b09] text-sm transition-colors"
                 >
@@ -168,8 +167,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="http://cssfiber.ng/contact-us"
-                  target="_blank"
+                  href="/contact-us"
                   rel="noopener noreferrer"
                   className="text-[#dacecd]/70 hover:text-[#f55b09] text-sm transition-colors"
                 >

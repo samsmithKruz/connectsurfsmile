@@ -128,7 +128,7 @@ function ContactHero() {
         </div>
       </div>
 
-      <style jsx>{`
+      <style>{`
         @keyframes scroll {
           0% {
             transform: translateY(0);

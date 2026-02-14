@@ -195,11 +195,11 @@ function TeamSection() {
         </p>
       </div>
 
-      <style jsx>{`
+      <style>{`
         .team-swiper {
           padding: 0.5rem 0 2rem 0;
         }
-        .team-swiper :global(.swiper-pagination-bullet) {
+        .team-swiper .swiper-pagination-bullet {
           width: 8px;
           height: 8px;
           background: #dacecd;
@@ -207,7 +207,7 @@ function TeamSection() {
           margin: 0 6px !important;
           transition: all 0.3s ease;
         }
-        .team-swiper :global(.swiper-pagination-bullet-active) {
+        .team-swiper .swiper-pagination-bullet-active {
           width: 24px;
           border-radius: 4px;
           background: #f55b09;
