@@ -58,7 +58,7 @@ function Header() {
           {/* Logo */}
           <Link to="/" className="shrink-0">
             <img
-              src="https://connectsurfsmile.com/wp-content/uploads/2024/10/logo-no-bg-1.png"
+              src="/logo.png"
               alt="Connect Surf and Smile"
               className={`h-7 w-auto transition-all duration-300 ${
                 isScrolled ? "h-9" : "h-7"

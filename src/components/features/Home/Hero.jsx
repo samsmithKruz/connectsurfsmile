@@ -226,7 +226,7 @@ function Hero() {
 
               {/* Main Image */}
               <img
-                src="https://connectsurfsmile.com/wp-content/uploads/2024/11/ini-edo.png"
+                src="/ini-edo.png"
                 alt="Connect Surf and Smile Hero"
                 className="relative z-10 w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
                 width="615"

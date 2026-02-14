@@ -11,7 +11,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start gap-8 pb-12 border-b border-[#dacecd]/20">
           <div className="max-w-xl">
             <img
-              src="https://connectsurfsmile.com/wp-content/uploads/2025/07/logo.png"
+              src="/logo.png"
               alt="Connect Surf and Smile"
               className="h-12 w-auto mb-4"
             />
