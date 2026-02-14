@@ -84,7 +84,7 @@ function ContactSection() {
   };
 
   return (
-    <section className="w-full bg-white py-20 lg:py-28 overflow-hidden">
+    <section id="contact" className="w-full bg-white py-20 lg:py-28 overflow-hidden">
       <div className="container mx-auto px-4">
         
         {/* Section Header */}

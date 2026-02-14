@@ -1,5 +1,5 @@
 /* eslint-disable no-unused-vars */
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 
 // Default SEO configuration for Connect Surf and Smile Limited
@@ -23,7 +23,7 @@ const DEFAULT_SEO = {
   logo: "/logo.png",
 
   // Social Media
-  twitterHandle: "@ConnectSurfSmile", // Update this when you have the actual handle
+  twitterHandle: "@ConnectSurfSmile",
   facebook: "ConnectSurfSmile",
   instagram: "connectsurfsmile",
   linkedin: "company/connect-surf-and-smile-limited",
@@ -85,7 +85,7 @@ const DEFAULT_SEO = {
   // SEO Defaults
   keywords:
     "wireless broadband, fiber optics, internet service provider, Nigeria, Uyo, Akwa Ibom, IPTV, VoIP, Wi-Fi calling, IoT, NCC licensed, tri-play services, CSS Fiber, CSS Switch, CSS Mobile, HySIP",
-  themeColor: "#f55b09", // Your primary color
+  themeColor: "#f55b09",
   type: "website",
 };
 
@@ -141,7 +141,7 @@ function SEO({
   const currentAddress = address || DEFAULT_SEO.address;
   const currentBusinessHours = businessHours || DEFAULT_SEO.businessHours;
 
-  // Organization Structured Data (Local Business)
+  // Organization Structured Data
   const organizationStructuredData = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -173,14 +173,14 @@ function SEO({
     ].filter(Boolean),
     knowsAbout: DEFAULT_SEO.services,
     slogan: "Surf, Smile, Connect",
-    foundingDate: "2023", // Update if known
+    foundingDate: "2023",
     hasCredential: DEFAULT_SEO.licenses.map((license) => ({
       "@type": "EducationalOccupationalCredential",
       credentialCategory: license,
     })),
   };
 
-  // Local Business Structured Data (more specific)
+  // Local Business Structured Data
   const localBusinessStructuredData = {
     "@context": "https://schema.org",
     "@type": "TelecommunicationsService",
@@ -210,7 +210,7 @@ function SEO({
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Telecommunications Services",
-        itemListElement: DEFAULT_SEO.services.map((service, index) => ({
+        itemListElement: DEFAULT_SEO.services.map((service) => ({
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
@@ -309,14 +309,16 @@ function SEO({
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <meta name="theme-color" content={DEFAULT_SEO.themeColor} />
       <meta httpEquiv="Content-Language" content="en" />
+
       {/* Company Name Verification */}
       <meta name="format-detection" content="telephone=no" />
       <meta name="geo.region" content="NG-AK" />
       <meta name="geo.placename" content="Uyo" />
-      <meta name="geo.position" content="5.0333;7.9167" />{" "}
-      {/* Uyo coordinates - please verify */}
+      <meta name="geo.position" content="5.0333;7.9167" />
+
       {/* Canonical URL */}
       <link rel="canonical" href={currentUrl} />
+
       {/* Robots Meta */}
       <meta
         name="robots"
@@ -326,6 +328,7 @@ function SEO({
         name="googlebot"
         content={`${noIndex ? "noindex" : "index"}, ${noFollow ? "nofollow" : "follow"}`}
       />
+
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={currentType} />
       <meta property="og:url" content={currentUrl} />
@@ -356,6 +359,7 @@ function SEO({
         property="business:contact_data:phone_number"
         content={currentPhone}
       />
+
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:site" content={currentTwitterHandle} />
@@ -364,6 +368,7 @@ function SEO({
       <meta name="twitter:description" content={currentDescription} />
       <meta name="twitter:image" content={currentImage} />
       <meta name="twitter:image:alt" content={currentImageAlt} />
+
       {/* Article specific meta tags */}
       {type === "article" && publishedTime && (
         <>
@@ -378,6 +383,7 @@ function SEO({
           ))}
         </>
       )}
+
       {/* Service specific meta tags */}
       {type === "service" && (
         <>
@@ -386,6 +392,7 @@ function SEO({
           <meta property="product:condition" content="new" />
         </>
       )}
+
       {/* JSON-LD Structured Data */}
       <script type="application/ld+json">
         {JSON.stringify(organizationStructuredData)}
@@ -404,6 +411,7 @@ function SEO({
           {JSON.stringify(articleStructuredData)}
         </script>
       )}
+
       {/* Additional children for page-specific meta tags */}
       {children}
     </Helmet>

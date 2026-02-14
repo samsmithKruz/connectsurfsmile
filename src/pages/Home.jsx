@@ -13,11 +13,24 @@ function Home() {
     <>
       <SEO
         title="Home"
-        description="Welcome to MyApp - A scalable React foundation with personality and purpose. Start building modern web applications today."
-        keywords="react, tailwindcss, web development, modern web, react router, vite"
-        image="/logo-black.jpg"
+        description="Connect Surf and Smile Limited is Nigeria's pioneering wireless broadband provider. We offer reliable fiber optics, IPTV, VoIP, and IoT solutions at affordable rates. NCC licensed with 4M+ connected users."
+        keywords="wireless broadband Nigeria, fiber optic internet Uyo, IPTV provider Nigeria, VoIP services, IoT solutions, NCC licensed ISP, affordable internet Akwa Ibom, CSS Fiber, HySIP"
+        image="/home-og-image.jpg"
+        imageAlt="Connect Surf and Smile - Revolutionary Wireless Broadband Solutions in Nigeria"
         type="website"
-      />
+        publishedTime="2025-01-01T00:00:00Z"
+        modifiedTime="2025-02-14T00:00:00Z"
+      >
+        {/* Additional page-specific meta tags */}
+        <meta
+          property="og:title"
+          content="Connect Surf and Smile - Nigeria's Leading Wireless Broadband Provider"
+        />
+        <meta name="twitter:label1" value="Services" />
+        <meta name="twitter:data1" value="Fiber, VoIP, IPTV, IoT" />
+        <meta name="twitter:label2" value="Coverage" />
+        <meta name="twitter:data2" value="7 States, 12+ Cities" />
+      </SEO>
       <Hero />
       <ServiceCards />
       <WhoWeAre />
